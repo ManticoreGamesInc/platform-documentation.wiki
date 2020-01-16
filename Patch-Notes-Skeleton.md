@@ -1,3 +1,10 @@
+```markdown
+---
+id: patch_notes
+name: Patch Notes
+title: Patch Notes
+---
+
 ## Alpha Update X: January 14th 2020
 
 ### Highlights
@@ -25,3 +32,4 @@
 #### Editor
 
 #### CORE Content
+```
