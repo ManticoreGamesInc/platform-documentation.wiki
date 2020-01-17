@@ -5,3 +5,52 @@
 - Install [TODO Highlight](https://marketplace.visualstudio.com/items?itemName=wayou.vscode-todo-highlight) extension.
 - Install [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) extension.
 - Install [Markdown All-In-One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one) extension and read description and configuration options.
+
+## Extras
+
+### Color Markdown Headers by Level
+
+<kbd>SHIFT</kbd> + <kbd>CTRL</kbd> + <kbd>P</kbd> > Open Settings (JSON) > paste at the end
+
+```json
+"editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+          "scope": "heading.1.markdown entity.name.section.markdown, heading.1.markdown punctuation.definition.heading.markdown",
+          "settings": {
+              "foreground": "#9cecfb",
+          }
+      },
+      {
+          "scope": "heading.2.markdown entity.name.section.markdown, heading.2.markdown punctuation.definition.heading.markdown",
+          "settings": {
+              "foreground": "#83a4d4",
+          }
+      },
+      {
+          "scope": "heading.3.markdown entity.name.section.markdown, heading.3.markdown punctuation.definition.heading.markdown",
+          "settings": {
+              "foreground": "#2bc0e4",
+          }
+      },
+      {
+          "scope": "heading.4.markdown entity.name.section.markdown, heading.4.markdown punctuation.definition.heading.markdown",
+          "settings": {
+              "foreground": "#1fa2ff",
+          }
+      },
+      {
+          "scope": "heading.5.markdown entity.name.section.markdown, heading.5.markdown punctuation.definition.heading.markdown",
+          "settings": {
+              "foreground": "#ff6e7f",
+          }
+      },
+      {
+          "scope": "heading.6.markdown entity.name.section.markdown, heading.6.markdown punctuation.definition.heading.markdown",
+          "settings": {
+              "foreground": "#9796f0",
+          }
+      }
+    ]
+  }
+```
