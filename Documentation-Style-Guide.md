@@ -164,10 +164,11 @@ If you want to use smaller pictures that get shown in full size on click, use th
 
 ### Converting GIF to Video
 
-Get ffmpeg from [here](https://ffmpeg.zeranoe.com/builds/) and put it onto your \\$PATH or the same folder as the GIF.
-Now run `ffmpeg -i file.gif -movflags faststart -pix_fmt yuv420p -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" out.mp4` from the command line.
+Get ffmpeg from [here](https://ffmpeg.zeranoe.com/builds/) ([direct link](https://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-4.2.1-win64-static.zip)) and put it onto your `$PATH` ([howto](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/´)) or the same folder as the GIF.
 
-After that is done, embed video like this:
+Now run `ffmpeg.exe -i file.gif -movflags faststart -pix_fmt yuv420p -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" out.mp4` from the command line.
+
+After that is done, embed the video like this:
 
 ```html
 <div class="mt-video">
