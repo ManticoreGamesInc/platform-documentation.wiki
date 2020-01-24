@@ -2,7 +2,7 @@
 
 ## Writing Conventions
 
-* If you are copy-pasting from Google Docs, please make sure you disable "Smart Quotes" in "Tools" -> "Preferences" before.
+* If you are copy-pasting from Google Docs, please make sure you disable "**Smart Quotes**" in "**Tools**" -> "**Preferences**" before.
 * Follow the [CORE Lua Style Guide](src/tutorials/gameplay/lua_style_guide.md) for scripting.
 * Name your objects in the hierarchy informatively.
 * Favor best practices like using `CoreObject` Asset References rather than `script.parent.parent:GetChildren([3])`.
@@ -27,7 +27,9 @@ Topic categories are added at the top of every file in this format:
 
 ```yaml
 ---
+id: costumes_in_core
 name: Costumes in CORE
+title: Costumes in CORE
 categories:
     - Reference
     - Art
@@ -49,7 +51,7 @@ The following categories are available: <!-- TODO: Talk about which ones we want
 | Weapon            | Intro to Melee Weapons, Intro to Guns    |
 | Ability           | How to Sprint, How to Cast a Magic Spell |
 
-Note: Setting a `name` is mandatory, `categories` are optional. If you add categories to a file, they will be listed on the [sitemap](src/generated/sitemap.md). (once Ben automates that)
+Note: Setting a `name` and `id` and `title` is mandatory, `categories` are optional. If you add categories to a file, they will be listed on the [sitemap](src/generated/sitemap.md) after you run `npm run tags`.
 
 ### Overview
 
@@ -131,21 +133,21 @@ In addition to the standard [Markdown](https://github.com/adam-p/markdown-here/w
 
 * `{: .style-good|.style-bad|.style-exception}` to highlight good/bad practice code examples.
 
-    Usage:
+Usage:
 
-    ```markdown
-        Good:
-        ```
-        local foo = {
-            bar = 2,
-        }
-
-        if foo then
-            -- do something
-        end
-        ```
-        {: .style-good}
+```markdown
+    Good:
     ```
+    local foo = {
+        bar = 2,
+    }
+
+    if foo then
+        -- do something
+    end
+    ```
+    {: .style-good}
+```
 
 ## Pictures
 
@@ -164,7 +166,7 @@ If you want to use smaller pictures that get shown in full size on click, use th
 
 ### Converting GIF to Video
 
-Get ffmpeg from [here](https://ffmpeg.zeranoe.com/builds/) ([direct link](https://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-4.2.1-win64-static.zip)) and put it onto your `$PATH` ([howto](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/´)) or the same folder as the GIF.
+You can either use any online video convertor or install **ffmpeg** from [here](https://ffmpeg.zeranoe.com/builds/) ([direct link](https://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-4.2.1-win64-static.zip)) and put it onto your `$PATH` ([howto](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/´)) or the same folder as the GIF.
 
 Now run `ffmpeg.exe -i file.gif -movflags faststart -pix_fmt yuv420p -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" out.mp4` from the command line.
 
@@ -182,12 +184,16 @@ After that is done, embed the video like this:
 
 * Message Tasha to get access to the CORE YouTube account, or Max for the VIMEO account, and upload and then use Markdown to embed them into your documents.
 
-    Usage:
+Usage:
 
-    `![YOUTUBE](/assets/placeholder_720p.png "LRLQE2N0DKc")` and `![VIMEO](/assets/placeholder_720p.png "LRLQE2N0DKc")`
+`![YOUTUBE](/assets/placeholder_720p.png "LRLQE2N0DKc")` 
 
-    Where the part in quotes is the video ID.
+and 
 
-    `![YOUTUBELIVE](/assets/placeholder_720p.png "LRLQE2N0DKc")`
+`![VIMEO](/assets/placeholder_720p.png "LRLQE2N0DKc")`
 
-    Where the part in quotes is the channel ID, for live streams.
+Where the part in quotes is the video ID.
+
+`![YOUTUBELIVE](/assets/placeholder_720p.png "LRLQE2N0DKc")`
+
+Where the part in quotes is the channel ID, for live streams.
