@@ -3,7 +3,7 @@
 ## Writing Conventions
 
 * If you are copy-pasting from Google Docs, please make sure you disable "**Smart Quotes**" in "**Tools**" -> "**Preferences**" before.
-* Follow the [CORE Lua Style Guide](src/tutorials/gameplay/lua_style_guide.md) for scripting.
+* Follow the [Core Lua Style Guide](src/tutorials/gameplay/lua_style_guide.md) for scripting.
 * Name your objects in the hierarchy informatively.
 * Favor best practices like using `CoreObject` Asset References rather than `script.parent.parent:GetChildren([3])`.
 * Tutorials should be less than an hour in length, and if higher, should be split into multi-part tutorials as part of a series.
@@ -28,9 +28,9 @@ Topic categories are added at the top of every file in this format:
 ```yaml
 ---
 id: costumes_in_core
-name: Costumes in CORE
-title: Costumes in CORE
-categories:
+name: Costumes in Core
+title: Costumes in Core
+tags:
     - Reference
     - Art
 ---
@@ -182,7 +182,7 @@ After that is done, embed the video like this:
 
 ## Long Tutorial Videos
 
-* Message Tasha to get access to the CORE YouTube account, or Max for the VIMEO account, and upload and then use Markdown to embed them into your documents.
+* Message Tasha to get access to the CoreGames YouTube account, or Max for the VIMEO account, and upload and then use Markdown to embed them into your documents.
 
 Usage:
 
