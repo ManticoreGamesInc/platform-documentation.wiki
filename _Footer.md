@@ -1,3 +1,3 @@
 <p align="center">
-  CORE Documentation Platform Wiki
+  Core Documentation Platform Wiki
 </p>
