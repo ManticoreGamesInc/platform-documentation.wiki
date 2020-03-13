@@ -19,9 +19,9 @@
 
 ## Tutorial Layout
 
-To encourage consistent styling, we provide CORE tutorial styling and writing guidelines.
+To encourage consistent styling, we provide Core tutorial styling and writing guidelines.
 
-### Topic Categories
+### Topic Tags
 
 Topic categories are added at the top of every file in this format:
 
@@ -37,9 +37,9 @@ tags:
 
 ```
 
-The following categories are available: <!-- TODO: Talk about which ones we want -->
+The following tags are available:
 
-| Topic Category    | Example Tutorial                         |
+| Topic Tag         | Example Tutorial                         |
 | ----------------- | ---------------------------------------- |
 | Game Creation     | First Platformer, First FPS              |
 | Scripting         | Intro to Lua, Coding Best Practices      |
@@ -51,7 +51,7 @@ The following categories are available: <!-- TODO: Talk about which ones we want
 | Weapon            | Intro to Melee Weapons, Intro to Guns    |
 | Ability           | How to Sprint, How to Cast a Magic Spell |
 
-Note: Setting a `name` and `id` and `title` is mandatory, `categories` are optional. If you add categories to a file, they will be listed on the [sitemap](src/generated/sitemap.md) after you run `npm run tags`.
+Note: Setting a `name` and `id` and `title` is mandatory, `tags` are optional. If you add categories to a file, they will be listed on the [sitemap](src/generated/sitemap.md) after you run `npm run tags`.
 
 ### Overview
 
@@ -182,7 +182,7 @@ After that is done, embed the video like this:
 
 ## Long Tutorial Videos
 
-* Message Tasha to get access to the CoreGames YouTube account, or Max for the VIMEO account, and upload and then use Markdown to embed them into your documents.
+* Message Tasha to get access to the Core Games YouTube account, or Max for the VIMEO account, and upload and then use Markdown to embed them into your documents.
 
 Usage:
 
