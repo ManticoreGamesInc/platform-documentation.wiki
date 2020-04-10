@@ -193,7 +193,3 @@ and
 `![VIMEO](/assets/placeholder_720p.png "LRLQE2N0DKc")`
 
 Where the part in quotes is the video ID.
-
-`![YOUTUBELIVE](/assets/placeholder_720p.png "LRLQE2N0DKc")`
-
-Where the part in quotes is the channel ID, for live streams.
