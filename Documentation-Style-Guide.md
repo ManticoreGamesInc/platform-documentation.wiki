@@ -14,7 +14,7 @@
 * Bold any button or object a user has to click on like `**Edit Terrain*`.
 * Make sure anything referenced in "**Community Content**" will exist in the future. (e.g. by checking with the gameplay team)
 * Make sure to include `<!-- TODO: XX -->` comments for stuff that needs clarification or you are planning changes for.
-* Use `<kbd>KEY</kbd>` highlight keyboard buttons.
+* Use `++key++` to highlight keyboard buttons. ([read more](https://facelessuser.github.io/pymdown-extensions/extensions/keys/))
 * Please use the Oxford comma.
 
 ## Tutorial Layout
