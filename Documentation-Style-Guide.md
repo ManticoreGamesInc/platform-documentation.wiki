@@ -186,10 +186,12 @@ After that is done, embed the video like this:
 
 Usage:
 
-`![YOUTUBE](/assets/placeholder_720p.png "LRLQE2N0DKc")` 
+```markdown
+![YOUTUBE](../../assets/placeholder_720p.png "k4JzElJ3pTc")
+{: .video-container }
 
-and 
+![YOUTUBE](../../assets/placeholder_720p.png "CQe0bOBUoSo")
+{: .video-container }` 
+```
 
-`![VIMEO](/assets/placeholder_720p.png "LRLQE2N0DKc")`
-
-Where the part in quotes is the video ID.
+Where the part in quotes is the video ID, spacing is important.
