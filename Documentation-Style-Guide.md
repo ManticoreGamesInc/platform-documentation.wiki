@@ -182,16 +182,14 @@ After that is done, embed the video like this:
 
 ## Long Tutorial Videos
 
-* Message Tasha to get access to the Core Games YouTube account, or Max for the VIMEO account, and upload and then use Markdown to embed them into your documents.
+* Message Tasha to get access to the Core Games YouTube account and upload and then use the following code to embed them into your documents.
 
 Usage:
 
 ```markdown
-![YOUTUBE](../../assets/placeholder_720p.png "k4JzElJ3pTc")
+<lite-youtube videoid="k4JzElJ3pTc" playlabel="Making a Pistol Shooter: Part 1"></lite-youtube>
 {: .video-container }
 
-![YOUTUBE](../../assets/placeholder_720p.png "CQe0bOBUoSo")
-{: .video-container }` 
+<lite-youtube videoid="k4JzElJ3pTc" playlabel="Making a Pistol Shooter: Part 1"></lite-youtube>
+{: .video-container }
 ```
-
-Where the part in quotes is the video ID, spacing is important.
